@@ -1,0 +1,21 @@
+server:
+  host: "0.0.0.0"
+  port: 50051
+  api_port: 5000
+  max_workers: 10
+
+detection:
+  fft_threshold: 0.15
+  edge_sensitivity: 2.0
+  min_face_size: 64
+  batch_size: 1
+  watermark_strength: 0.02
+  watermark_frequency_min: 8
+  watermark_frequency_max: 64
+  watermark_use_saliency: true
+
+enable_watermark: true
+
+logging:
+  level: "INFO"
+  file: "logs/engine.log"
